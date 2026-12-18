@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chúc Mừng Sinh Nhật Mẹ · Kỷ Dậu 1969</title>
+<meta name="description" content="Chúc mừng sinh nhật Mẹ, tuổi Kỷ Dậu (con Gà), 18/12/1969.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐓</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+  :root {
+    --red: #b3202a;
+    --red-deep: #7a1018;
+    --gold: #e8b64c;
+    --gold-light: #f6dc9a;
+    --earth: #8a5a2b;
+    --ochre: #c98b3a;
+    --cream: #fbf3e2;
+    --ink: #3a2414;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 1.5rem 5rem;
+    color: var(--gold-light);
+    background:
+      radial-gradient(circle at 50% 38%, rgba(232,182,76,.28), transparent 55%),
+      radial-gradient(circle at 15% 85%, rgba(201,139,58,.25), transparent 40%),
+      linear-gradient(160deg, var(--red) 0%, var(--red-deep) 100%);
+    overflow: hidden;
+  }
+  /* subtle cloud pattern */
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M20 70c0-8 7-14 15-12 2-9 14-11 19-3 7-4 16 1 15 9 7 0 9 9 3 12H24c-3 0-4-3-4-6z' fill='none' stroke='%23f6dc9a' stroke-opacity='.12' stroke-width='2'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+  .lantern {
+    position: absolute; top: 0;
+    width: 54px;
+    transform-origin: top center;
+    animation: sway 4s ease-in-out infinite alternate;
+  }
+  .lantern.l1 { left: 7%; }
+  .lantern.l2 { right: 7%; animation-delay: -2s; }
+  @keyframes sway { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+
+  .eyebrow {
+    font-size: .95rem;
+    letter-spacing: .35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: .5rem;
+    position: relative;
+  }
+  .rooster {
+    width: min(280px, 62vw);
+    margin: .5rem 0 1rem;
+    filter: drop-shadow(0 10px 25px rgba(0,0,0,.35));
+    animation: float 5s ease-in-out infinite;
+    position: relative;
+  }
+  @keyframes float { 50% { transform: translateY(-10px); } }
+  h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 800;
+    font-size: clamp(2.4rem, 8vw, 5rem);
+    line-height: 1.1;
+    color: var(--gold-light);
+    text-shadow: 0 3px 0 var(--red-deep), 0 8px 30px rgba(0,0,0,.35);
+    position: relative;
+  }
+  h1 .me {
+    display: block;
+    font-family: "Dancing Script", cursive;
+    font-size: 1.35em;
+    color: var(--gold);
+  }
+  .sub {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    opacity: .92;
+    position: relative;
+  }
+  .age-badge {
+    margin-top: 2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: .9rem;
+    padding: .7rem 1.6rem;
+    border: 2px solid var(--gold);
+    border-radius: 999px;
+    background: rgba(0,0,0,.15);
+    position: relative;
+  }
+  .age-badge b {
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .scroll-hint {
+    position: absolute;
+    bottom: 1.5rem;
+    color: var(--gold);
+    font-size: 1.6rem;
+    text-decoration: none;
+    animation: bob 1.8s ease-in-out infinite;
+  }
+  @keyframes bob { 50% { transform: translateY(6px); } }
+
+  /* ---------- Sections ---------- */
+  section { padding: 5rem 1.5rem; }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    color: var(--red);
+    text-align: center;
+    margin-bottom: .4rem;
+  }
+  .divider {
+    display: flex; align-items: center; justify-content: center; gap: .8rem;
+    color: var(--ochre);
+    margin-bottom: 2.5rem;
+  }
+  .divider::before, .divider::after {
+    content: ""; height: 1px; width: 70px; background: var(--ochre);
+  }
+
+  /* Zodiac */
+  .zodiac { background: var(--cream); }
+  .intro {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 2.5rem;
+    font-size: 1.05rem;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #ecd9b0;
+    border-top: 4px solid var(--red);
+    border-radius: 14px;
+    padding: 1.6rem 1.4rem;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(138,90,43,.08);
+  }
+  .card .glyph {
+    font-family: "Playfair Display", serif;
+    font-size: 2.6rem;
+    color: var(--red);
+    line-height: 1.1;
+  }
+  .card h3 {
+    font-size: 1.1rem;
+    color: var(--earth);
+    margin: .5rem 0 .3rem;
+  }
+  .card p { font-size: .95rem; }
+
+  .traits {
+    margin-top: 3rem;
+    display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem;
+  }
+  .trait {
+    padding: .5rem 1.1rem;
+    border-radius: 999px;
+    background: var(--gold-light);
+    color: var(--red-deep);
+    font-weight: 600;
+    font-size: .95rem;
+  }
+
+  /* Wishes */
+  .wishes {
+    background:
+      linear-gradient(rgba(122,16,24,.92), rgba(122,16,24,.92)),
+      repeating-linear-gradient(45deg, var(--ochre) 0 2px, transparent 2px 18px);
+    color: var(--cream);
+  }
+  .wishes h2 { color: var(--gold); }
+  .wishes .divider { color: var(--gold); }
+  .wishes .divider::before, .wishes .divider::after { background: var(--gold); }
+  .couplets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+  .couplet {
+    border: 1.5px solid var(--gold);
+    border-radius: 10px;
+    padding: 1.3rem 1rem;
+    text-align: center;
+    background: rgba(232,182,76,.08);
+  }
+  .couplet strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 1.35rem;
+    color: var(--gold-light);
+  }
+  .couplet span { font-size: .9rem; opacity: .85; }
+
+  .letter {
+    max-width: 680px;
+    margin: 0 auto;
+    background: var(--cream);
+    color: var(--ink);
+    border-radius: 6px;
+    padding: 2.5rem 2.2rem;
+    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+    position: relative;
+  }
+  .letter::before {
+    content: "";
+    position: absolute; inset: 10px;
+    border: 1px solid var(--ochre);
+    border-radius: 3px;
+    pointer-events: none;
+  }
+  .letter p { margin-bottom: 1rem; font-size: 1.05rem; }
+  .letter .greet {
+    font-family: "Dancing Script", cursive;
+    font-size: 2rem;
+    color: var(--red);
+    margin-bottom: .8rem;
+  }
+  .letter .sign {
+    font-family: "Dancing Script", cursive;
+    font-size: 1.7rem;
+    color: var(--red);
+    text-align: right;
+    margin: 1.5rem 0 0;
+  }
+
+  /* Cake */
+  .cake-section { text-align: center; background: var(--cream); }
+  .cake-section p.hint { margin-bottom: 1.5rem; color: var(--earth); }
+  #cake { width: min(320px, 85vw); cursor: pointer; user-select: none; }
+  .candle-flame { transform-origin: center bottom; animation: flicker .35s ease-in-out infinite alternate; }
+  .candle.out .candle-flame { display: none; }
+  .candle .smoke { opacity: 0; }
+  .candle.out .smoke { animation: smoke 1.6s ease-out forwards; }
+  @keyframes flicker { from { transform: scale(1, 1) rotate(-3deg); } to { transform: scale(.9, 1.1) rotate(3deg); } }
+  @keyframes smoke { 0% { opacity: .7; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-30px); } }
+  #cake-msg {
+    min-height: 2.2rem;
+    margin-top: 1rem;
+    font-family: "Dancing Script", cursive;
+    font-size: 1.8rem;
+    color: var(--red);
+  }
+  button.relight {
+    margin-top: .5rem;
+    font: inherit;
+    padding: .5rem 1.3rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--red);
+    background: transparent;
+    color: var(--red);
+    cursor: pointer;
+    display: none;
+  }
+  button.relight:hover { background: var(--red); color: var(--cream); }
+
+  footer {
+    background: var(--red-deep);
+    color: var(--gold-light);
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: .9rem;
+  }
+
+  /* Confetti canvas */
+  #confetti { position: fixed; inset: 0; pointer-events: none; z-index: 50; }
+
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s ease, transform .9s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+  @media (max-width: 600px) {
+    .lantern { width: 40px; }
+    .letter { padding: 2rem 1.4rem; }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <!-- Lanterns -->
+  <svg class="lantern l1" viewBox="0 0 60 130" aria-hidden="true">
+    <line x1="30" y1="0" x2="30" y2="30" stroke="#e8b64c" stroke-width="2"/>
+    <rect x="20" y="28" width="20" height="6" rx="2" fill="#e8b64c"/>
+    <ellipse cx="30" cy="62" rx="26" ry="30" fill="#d62f3a" stroke="#e8b64c" stroke-width="2"/>
+    <path d="M30 32v60M14 40q-8 22 0 44M46 40q8 22 0 44" stroke="#e8b64c" stroke-width="1.2" fill="none" opacity=".8"/>
+    <rect x="20" y="90" width="20" height="6" rx="2" fill="#e8b64c"/>
+    <path d="M24 96v26M30 96v30M36 96v26" stroke="#e8b64c" stroke-width="1.5"/>
+  </svg>
+  <svg class="lantern l2" viewBox="0 0 60 130" aria-hidden="true">
+    <line x1="30" y1="0" x2="30" y2="30" stroke="#e8b64c" stroke-width="2"/>
+    <rect x="20" y="28" width="20" height="6" rx="2" fill="#e8b64c"/>
+    <ellipse cx="30" cy="62" rx="26" ry="30" fill="#d62f3a" stroke="#e8b64c" stroke-width="2"/>
+    <path d="M30 32v60M14 40q-8 22 0 44M46 40q8 22 0 44" stroke="#e8b64c" stroke-width="1.2" fill="none" opacity=".8"/>
+    <rect x="20" y="90" width="20" height="6" rx="2" fill="#e8b64c"/>
+    <path d="M24 96v26M30 96v30M36 96v26" stroke="#e8b64c" stroke-width="1.5"/>
+  </svg>
+
+  <p class="eyebrow">18 · 12 · 1969 &nbsp;—&nbsp; Kỷ Dậu</p>
+
+  <!-- Rooster (paper-cut style) -->
+  <svg class="rooster" viewBox="0 0 220 220" role="img" aria-label="Chú gà trống">
+    <circle cx="110" cy="110" r="104" fill="#e8b64c" opacity=".18"/>
+    <circle cx="110" cy="110" r="96" fill="none" stroke="#e8b64c" stroke-width="2" stroke-dasharray="4 7"/>
+    <!-- tail feathers -->
+    <path d="M128 122 C 140 60, 182 34, 200 58 C 182 56, 164 76, 150 128 Z" fill="#7a1018"/>
+    <path d="M132 126 C 156 72, 196 70, 204 98 C 188 88, 170 100, 154 134 Z" fill="#e8b64c"/>
+    <path d="M134 132 C 166 102, 200 112, 196 142 C 184 126, 166 128, 150 142 Z" fill="#c98b3a"/>
+    <path d="M132 138 C 160 132, 184 148, 174 170 C 168 154, 152 150, 138 150 Z" fill="#7a1018"/>
+    <!-- legs -->
+    <g stroke="#e8b64c" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M100 160 L 96 190 M96 190 l-12 4 M96 190 l2 8 M96 190 l10 3"/>
+      <path d="M120 160 L 124 190 M124 190 l-10 4 M124 190 l4 8 M124 190 l12 2"/>
+    </g>
+    <!-- body -->
+    <path d="M70 92 C 54 120, 64 166, 108 168 C 146 170, 160 140, 146 122 C 132 108, 108 112, 96 92 Z" fill="#d62f3a"/>
+    <!-- neck -->
+    <path d="M62 56 C 52 78, 58 100, 74 112 L 100 102 C 92 86, 94 66, 84 52 Z" fill="#c98b3a"/>
+    <path d="M66 72 q8 6 16 2 M64 84 q10 7 20 2 M68 96 q10 6 20 0" stroke="#7a1018" stroke-width="2" fill="none" opacity=".55"/>
+    <!-- wing -->
+    <path d="M96 128 C 110 110, 142 118, 140 138 C 132 152, 106 152, 96 128 Z" fill="#e8b64c"/>
+    <path d="M104 134 q14 4 28 0 M108 142 q12 3 24 -1" stroke="#7a1018" stroke-width="2" fill="none" opacity=".6"/>
+    <!-- head -->
+    <circle cx="72" cy="56" r="16" fill="#c98b3a"/>
+    <!-- comb -->
+    <path d="M58 46 C 54 30, 66 28, 67 40 C 66 22, 80 22, 78 38 C 82 24, 96 30, 88 46 Z" fill="#d62f3a"/>
+    <!-- beak -->
+    <path d="M58 54 L 42 60 L 58 64 Z" fill="#e8b64c"/>
+    <!-- wattle -->
+    <path d="M58 66 C 52 76, 56 84, 63 80 C 66 74, 64 70, 62 64 Z" fill="#d62f3a"/>
+    <!-- eye -->
+    <circle cx="68" cy="53" r="3.2" fill="#3a2414"/>
+    <circle cx="69" cy="52" r="1" fill="#fff"/>
+  </svg>
+
+  <h1>Chúc Mừng Sinh Nhật <span class="me">Mẹ yêu</span></h1>
+  <p class="sub">Happy Birthday, Mom · Mừng tuổi mới của chú Gà vàng Kỷ Dậu</p>
+
+  <div class="age-badge"><b id="age">57</b><span>mùa xuân<br>yêu thương</span></div>
+
+  <a class="scroll-hint" href="#zodiac" aria-label="Cuộn xuống">⌄</a>
+</header>
+
+<!-- ================= ZODIAC ================= -->
+<section class="zodiac" id="zodiac">
+  <div class="wrap">
+    <h2 class="reveal">Tuổi Kỷ Dậu · Con Gà</h2>
+    <div class="divider reveal">🐓</div>
+    <p class="intro reveal">
+      Mẹ sinh năm 1969, năm Kỷ Dậu, cầm tinh con Gà.
+      Mỗi sáng tiếng gà gáy gọi bình minh, cũng như Mẹ luôn là người dậy sớm nhất,
+      lo lắng và giữ ấm cho cả nhà.
+    </p>
+
+    <div class="cards">
+      <div class="card reveal">
+        <div class="glyph">己</div>
+        <h3>Thiên can: Kỷ</h3>
+        <p>Hành Thổ (âm): vững vàng, bao dung, nuôi dưỡng như đất mẹ.</p>
+      </div>
+      <div class="card reveal">
+        <div class="glyph">酉</div>
+        <h3>Địa chi: Dậu</h3>
+        <p>Con Gà: siêng năng, chu đáo, thẳng thắn và luôn đúng giờ.</p>
+      </div>
+      <div class="card reveal">
+        <div class="glyph">土</div>
+        <h3>Mệnh: Đại Trạch Thổ</h3>
+        <p>"Đất nền nhà lớn": nơi cả gia đình tựa vào và trở về.</p>
+      </div>
+    </div>
+
+    <div class="traits">
+      <span class="trait reveal">Chăm chỉ</span>
+      <span class="trait reveal">Tận tụy</span>
+      <span class="trait reveal">Thẳng thắn</span>
+      <span class="trait reveal">Dũng cảm</span>
+      <span class="trait reveal">Ấm áp</span>
+      <span class="trait reveal">Chu đáo</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WISHES ================= -->
+<section class="wishes" id="wishes">
+  <div class="wrap">
+    <h2 class="reveal">Lời Chúc Gửi Mẹ</h2>
+    <div class="divider reveal">✿</div>
+
+    <div class="couplets">
+      <div class="couplet reveal"><strong>Phúc như Đông Hải</strong><span>Phúc lớn như biển Đông</span></div>
+      <div class="couplet reveal"><strong>Thọ tỷ Nam Sơn</strong><span>Sống lâu như núi Nam</span></div>
+      <div class="couplet reveal"><strong>Vạn sự như ý</strong><span>Mọi điều đều như ý</span></div>
+      <div class="couplet reveal"><strong>An khang thịnh vượng</strong><span>Bình an, khỏe mạnh, sung túc</span></div>
+    </div>
+
+    <!-- ✏️ EDIT THIS LETTER: replace with your own words to Mom -->
+    <div class="letter reveal">
+      <p class="greet">Mẹ yêu của con,</p>
+      <p>
+        Hôm nay là sinh nhật Mẹ, con muốn gửi đến Mẹ lời cảm ơn sâu sắc nhất.
+        Cảm ơn Mẹ vì những buổi sáng dậy sớm, những bữa cơm ấm áp,
+        và vì đã luôn ở bên con trong từng bước đường đời.
+      </p>
+      <p>
+        Như chú gà trống gáy vang đón bình minh, Mẹ luôn mang đến ánh sáng và niềm vui cho cả nhà.
+        Con chúc Mẹ tuổi mới thật nhiều sức khỏe, luôn vui vẻ, bình an,
+        và mãi mãi là người Mẹ tuyệt vời nhất của con.
+      </p>
+      <p>Con yêu Mẹ rất nhiều! ❤️</p>
+      <p class="sign">Con của Mẹ</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAKE ================= -->
+<section class="cake-section" id="cake-section">
+  <div class="wrap">
+    <h2 class="reveal">Thổi Nến Nào!</h2>
+    <div class="divider reveal">🕯️</div>
+    <p class="hint reveal">Mẹ hãy ước một điều, rồi chạm vào từng ngọn nến để thổi tắt nhé.</p>
+
+    <svg id="cake" viewBox="0 0 300 260" aria-label="Bánh sinh nhật">
+      <!-- plate -->
+      <ellipse cx="150" cy="232" rx="135" ry="18" fill="#ecd9b0"/>
+      <!-- bottom tier -->
+      <rect x="40" y="150" width="220" height="80" rx="12" fill="#b3202a"/>
+      <path d="M40 165 q18 18 36 0 t36 0 t36 0 t36 0 t36 0 t40 0 v-6 h-220z" fill="#f6dc9a"/>
+      <g fill="#e8b64c">
+        <circle cx="80" cy="200" r="5"/><circle cx="120" cy="208" r="5"/><circle cx="160" cy="200" r="5"/><circle cx="200" cy="208" r="5"/><circle cx="235" cy="198" r="5"/>
+      </g>
+      <!-- top tier -->
+      <rect x="75" y="100" width="150" height="56" rx="10" fill="#c98b3a"/>
+      <path d="M75 112 q15 14 30 0 t30 0 t30 0 t30 0 t30 0 v-6 h-150z" fill="#fbf3e2"/>
+      <text x="150" y="142" text-anchor="middle" font-family="Playfair Display, serif" font-weight="800" font-size="22" fill="#fbf3e2">57</text>
+      <!-- candles -->
+      <g id="candles"></g>
+    </svg>
+
+    <div id="cake-msg" aria-live="polite"></div>
+    <button class="relight" id="relight">Thắp lại nến</button>
+  </div>
+</section>
+
+<footer>
+  Với tất cả tình yêu dành cho Mẹ · 18/12/1969 – 18/12/<span id="year">2026</span>
+</footer>
+
+<script>
+  // ---- Age (updates automatically each year) ----
+  (function () {
+    const born = new Date(1969, 11, 18);
+    const now = new Date();
+    let age = now.getFullYear() - born.getFullYear();
+    if (now.getMonth() < 11 || (now.getMonth() === 11 && now.getDate() < 18)) age--;
+    document.getElementById("age").textContent = age;
+    document.getElementById("year").textContent = now.getFullYear();
+    const cakeNum = document.querySelector("#cake text");
+    if (cakeNum) cakeNum.textContent = age;
+  })();
+
+  // ---- Reveal on scroll ----
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+  // ---- Confetti ----
+  const canvas = document.getElementById("confetti");
+  const ctx = canvas.getContext("2d");
+  let pieces = [];
+  const colors = ["#b3202a", "#e8b64c", "#f6dc9a", "#c98b3a", "#d62f3a"];
+  function resize() { canvas.width = innerWidth; canvas.height = innerHeight; }
+  addEventListener("resize", resize); resize();
+  function burst(n = 160) {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    for (let i = 0; i < n; i++) {
+      pieces.push({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * canvas.height * 0.5,
+        w: 6 + Math.random() * 6, h: 8 + Math.random() * 8,
+        vy: 2 + Math.random() * 3, vx: -1.5 + Math.random() * 3,
+        r: Math.random() * Math.PI, vr: -0.1 + Math.random() * 0.2,
+        c: colors[(Math.random() * colors.length) | 0],
+        petal: Math.random() < 0.4
+      });
+    }
+    if (!running) { running = true; requestAnimationFrame(tick); }
+  }
+  let running = false;
+  function tick() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach((p) => {
+      p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c;
+      if (p.petal) { ctx.beginPath(); ctx.ellipse(0, 0, p.w / 2, p.h / 2, 0, 0, Math.PI * 2); ctx.fill(); }
+      else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore();
+    });
+    pieces = pieces.filter((p) => p.y < canvas.height + 30);
+    if (pieces.length) requestAnimationFrame(tick);
+    else { running = false; ctx.clearRect(0, 0, canvas.width, canvas.height); }
+  }
+  addEventListener("load", () => setTimeout(() => burst(180), 500));
+
+  // ---- Candles ----
+  const NS = "http://www.w3.org/2000/svg";
+  const candleG = document.getElementById("candles");
+  const xs = [100, 125, 150, 175, 200];
+  const msg = document.getElementById("cake-msg");
+  const relight = document.getElementById("relight");
+  function makeCandles() {
+    candleG.innerHTML = "";
+    xs.forEach((x, i) => {
+      const g = document.createElementNS(NS, "g");
+      g.setAttribute("class", "candle");
+      g.setAttribute("tabindex", "0");
+      g.setAttribute("role", "button");
+      g.setAttribute("aria-label", "Nến " + (i + 1));
+      g.innerHTML = `
+        <rect x="${x - 4}" y="62" width="8" height="40" rx="2" fill="${i % 2 ? "#fbf3e2" : "#f6dc9a"}"/>
+        <path d="M${x - 4} 72 l8 -5 M${x - 4} 84 l8 -5 M${x - 4} 96 l8 -5" stroke="#b3202a" stroke-width="2"/>
+        <line x1="${x}" y1="62" x2="${x}" y2="56" stroke="#3a2414" stroke-width="1.5"/>
+        <g class="candle-flame" style="animation-delay:${-i * 0.13}s">
+          <ellipse cx="${x}" cy="46" rx="6" ry="11" fill="#e8b64c"/>
+          <ellipse cx="${x}" cy="49" rx="3" ry="6" fill="#fff6d6"/>
+        </g>
+        <circle class="smoke" cx="${x}" cy="48" r="4" fill="#bbb"/>
+        <rect x="${x - 14}" y="30" width="28" height="74" fill="transparent"/>`;
+      const blow = () => {
+        if (g.classList.contains("out")) return;
+        g.classList.add("out");
+        if (!candleG.querySelector(".candle:not(.out)")) {
+          msg.textContent = "Điều ước của Mẹ sẽ thành hiện thực! 🎉";
+          relight.style.display = "inline-block";
+          burst(220);
+        }
+      };
+      g.addEventListener("click", blow);
+      g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); blow(); } });
+      candleG.appendChild(g);
+    });
+  }
+  relight.addEventListener("click", () => { msg.textContent = ""; relight.style.display = "none"; makeCandles(); });
+  makeCandles();
+</script>
+</body>
+</html>
