@@ -1,0 +1,40 @@
+/* Palette, reset, shared layout and utilities */
+
+:root {
+  --red: #b3202a; --red-deep: #7a1018; --night: #2a0a0e;
+  --gold: #e8b64c; --gold-light: #f6dc9a;
+  --earth: #8a5a2b; --ochre: #c98b3a; --cream: #fbf3e2; --ink: #3a2414;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Be Vietnam Pro", system-ui, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.7; overflow-x: hidden; }
+[hidden] { display: none !important; }
+
+/* ---------- Sections ---------- */
+section { padding: 5rem 1.5rem; }
+.wrap { max-width: 980px; margin: 0 auto; }
+h2 { font-family: "Playfair Display", serif; font-size: clamp(1.8rem, 5vw, 2.6rem); color: var(--red); text-align: center; margin-bottom: .4rem; }
+.divider { display: flex; align-items: center; justify-content: center; gap: .8rem; color: var(--ochre); margin-bottom: 2.2rem; }
+.divider::before, .divider::after { content: ""; height: 1px; width: 70px; background: currentColor; }
+.intro { text-align: center; max-width: 640px; margin: 0 auto 2.5rem; font-size: 1.05rem; }
+
+footer { background: var(--red-deep); color: var(--gold-light); text-align: center; padding: 2rem 1rem; font-size: .9rem; }
+
+/* Floating music button */
+#music {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 60; font: inherit; font-size: .9rem; cursor: pointer;
+  display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 1rem; border-radius: 999px;
+  border: 1.5px solid var(--gold); background: rgba(122,16,24,.9); color: var(--gold-light); box-shadow: 0 6px 18px rgba(0,0,0,.3);
+}
+#music i { font-style: normal; display: inline-block; }
+#music.on i { animation: spin 2.5s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+#confetti { position: fixed; inset: 0; pointer-events: none; z-index: 50; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s ease, transform .9s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}

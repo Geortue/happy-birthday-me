@@ -1,43 +1,6 @@
-// Shared 3D building blocks: the Kỷ Dậu (Earth Rooster), lanterns, glow textures.
+// The Kỷ Dậu Earth Rooster, built from low-poly primitives.
 import * as THREE from 'three';
-
-export const C = {
-  red: 0xd62f3a,
-  deep: 0x7a1018,
-  gold: 0xe8b64c,
-  ochre: 0xc98b3a,
-  cream: 0xfbf3e2,
-  ink: 0x24140c,
-};
-
-export const mat = (color, opts = {}) =>
-  new THREE.MeshStandardMaterial({ color, roughness: 0.55, metalness: 0.08, flatShading: true, ...opts });
-
-let _glow;
-export function glowTexture() {
-  if (_glow) return _glow;
-  const c = document.createElement('canvas');
-  c.width = c.height = 128;
-  const g = c.getContext('2d');
-  const grd = g.createRadialGradient(64, 64, 0, 64, 64, 64);
-  grd.addColorStop(0, 'rgba(255,255,255,1)');
-  grd.addColorStop(0.25, 'rgba(255,255,255,.6)');
-  grd.addColorStop(1, 'rgba(255,255,255,0)');
-  g.fillStyle = grd;
-  g.fillRect(0, 0, 128, 128);
-  _glow = new THREE.CanvasTexture(c);
-  _glow.colorSpace = THREE.SRGBColorSpace;
-  return _glow;
-}
-
-export function glowSprite(color, scale, opacity = 1) {
-  const s = new THREE.Sprite(new THREE.SpriteMaterial({
-    map: glowTexture(), color, transparent: true, opacity,
-    depthWrite: false, blending: THREE.AdditiveBlending,
-  }));
-  s.scale.setScalar(scale);
-  return s;
-}
+import { C, mat } from './palette.js';
 
 // Tube along a curve that tapers to a point: used for the sickle tail feathers.
 function taperedTube(curve, radius, segs = 32, radial = 6) {
@@ -155,32 +118,4 @@ export function buildRooster() {
   const pivot = new THREE.Group();
   pivot.add(root);
   return { pivot, head, tail, meshes, height: box.max.y };
-}
-
-export function buildLantern() {
-  const g = new THREE.Group();
-  const pts = [];
-  for (let k = 0; k <= 12; k++) {
-    const t = -Math.PI / 2 + (k / 12) * Math.PI;
-    pts.push(new THREE.Vector2(0.18 + 0.48 * Math.cos(t), 0.68 * Math.sin(t)));
-  }
-  const body = new THREE.Mesh(
-    new THREE.LatheGeometry(pts, 14),
-    new THREE.MeshStandardMaterial({
-      color: 0xd62f3a, emissive: 0xff3a22, emissiveIntensity: 0.85,
-      roughness: 0.6, flatShading: true, side: THREE.DoubleSide,
-    }),
-  );
-  g.add(body);
-  const gold = mat(C.gold, { metalness: 0.5, roughness: 0.35 });
-  const cap = new THREE.CylinderGeometry(0.24, 0.26, 0.12, 14);
-  const top = new THREE.Mesh(cap, gold); top.position.y = 0.72; g.add(top);
-  const bot = new THREE.Mesh(cap, gold); bot.position.y = -0.72; g.add(bot);
-  const tassel = new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.55, 8), gold);
-  tassel.position.y = -1.08; tassel.rotation.x = Math.PI; g.add(tassel);
-  const string = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 4, 4), mat(0x3a1a10));
-  string.position.y = 2.75; g.add(string);
-  const glow = glowSprite(0xff6a2a, 3.4, 0.55);
-  g.add(glow);
-  return g;
 }

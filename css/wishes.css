@@ -1,0 +1,64 @@
+/* Wishes: couplet cards, envelope, letter */
+
+.wishes { background: linear-gradient(rgba(122,16,24,.93), rgba(90,12,18,.96)), repeating-linear-gradient(45deg, var(--ochre) 0 2px, transparent 2px 18px); color: var(--cream); }
+.wishes h2 { color: var(--gold); }
+.wishes .divider { color: var(--gold); }
+.couplets { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.1rem; margin-bottom: 3.5rem; perspective: 900px; }
+.couplet {
+  --rx: 0deg; --ry: 0deg; --mx: 50%;
+  border: 1.5px solid var(--gold); border-radius: 12px; padding: 1.5rem 1rem; text-align: center;
+  background: radial-gradient(circle at var(--mx) 0%, rgba(246,220,154,.28), rgba(232,182,76,.06) 60%);
+  transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .3s ease-out; transform-style: preserve-3d;
+}
+.couplet strong { display: block; font-family: "Playfair Display", serif; font-size: 1.4rem; color: var(--gold-light); transform: translateZ(30px); }
+.couplet span { font-size: .9rem; opacity: .85; }
+
+/* Envelope */
+.envelope-wrap { text-align: center; transition: opacity .5s, transform .5s; }
+.envelope-wrap.gone { display: none; }
+.envelope {
+  position: relative; width: min(360px, 86vw); aspect-ratio: 360 / 230; margin: 0 auto; border: 0; background: none; cursor: pointer;
+  perspective: 900px; display: block; font: inherit; animation: wiggle 3s ease-in-out infinite;
+}
+.envelope.open { animation: none; }
+@keyframes wiggle { 0%, 80%, 100% { transform: rotate(0); } 85% { transform: rotate(-3deg); } 90% { transform: rotate(3deg); } 95% { transform: rotate(-2deg); } }
+.env-back, .env-front, .env-flap, .env-paper { position: absolute; inset: 0; border-radius: 8px; }
+.env-back { background: #8f1420; box-shadow: 0 20px 45px rgba(0,0,0,.45); }
+.env-paper {
+  inset: 8% 7% 10%; background: var(--cream); color: var(--red); font-family: "Dancing Script", cursive; font-size: 1.6rem;
+  display: flex; align-items: flex-start; justify-content: center; padding-top: 6%;
+  transition: transform .8s .45s cubic-bezier(.3,1.2,.5,1); z-index: 1;
+}
+.env-front { background: #c42633; clip-path: polygon(0 0, 50% 56%, 100% 0, 100% 100%, 0 100%); z-index: 2; }
+.env-flap {
+  background: #a81b28; clip-path: polygon(0 0, 100% 0, 50% 60%); transform-origin: top; z-index: 3;
+  transition: transform .6s ease-in, z-index 0s .3s;
+}
+.env-seal {
+  position: absolute; left: 50%; top: 52%; width: 62px; height: 62px; margin: -31px 0 0 -31px; z-index: 4; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffe7a6, var(--gold) 55%, #a8781c); color: var(--red-deep);
+  display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 600; box-shadow: 0 4px 10px rgba(0,0,0,.35);
+  transition: opacity .3s, transform .3s;
+}
+.envelope.open .env-seal { opacity: 0; transform: scale(1.6); }
+.envelope.open .env-flap { transform: rotateX(180deg); z-index: 0; }
+.envelope.open .env-paper { transform: translateY(-55%); }
+.env-hint { margin-top: 1.2rem; color: var(--gold); font-size: .95rem; }
+
+.letter {
+  max-width: 680px; margin: 0 auto; background: var(--cream); color: var(--ink); border-radius: 6px;
+  padding: 2.5rem 2.2rem; box-shadow: 0 20px 50px rgba(0,0,0,.35); position: relative;
+  opacity: 0; transform: translateY(40px) rotateX(18deg) scale(.95); transition: opacity .8s, transform .9s cubic-bezier(.3,1.2,.5,1);
+}
+.letter.show { opacity: 1; transform: none; }
+.letter::before { content: ""; position: absolute; inset: 10px; border: 1px solid var(--ochre); border-radius: 3px; pointer-events: none; }
+.letter p { margin-bottom: 1rem; font-size: 1.05rem; }
+.letter .greet { font-family: "Dancing Script", cursive; font-size: 2rem; color: var(--red); margin-bottom: .8rem; }
+.letter .sign { font-family: "Dancing Script", cursive; font-size: 1.7rem; color: var(--red); text-align: right; margin: 1.5rem 0 0; }
+
+@media (max-width: 600px) {
+  .letter { padding: 2rem 1.4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .letter { opacity: 1; transform: none; }
+}

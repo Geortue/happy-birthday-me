@@ -1,0 +1,6 @@
+/* Live counter strip */
+
+.counter { background: var(--gold); color: var(--red-deep); padding: 1.6rem 1.2rem; }
+.counter .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; text-align: center; }
+.counter b { display: block; font-family: "Playfair Display", serif; font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.counter span { font-size: .9rem; }

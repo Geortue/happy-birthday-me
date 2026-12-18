@@ -1,0 +1,16 @@
+/* 3D cake section and its controls */
+
+.cake-section .wrap { max-width: 1200px; }
+.cake-section { text-align: center; color: var(--cream); background: radial-gradient(ellipse at 50% 70%, #5a1218, var(--night) 70%); }
+.cake-section h2 { color: var(--gold); }
+.cake-section .divider { color: var(--gold); }
+.cake-section p.hint { color: var(--gold-light); opacity: .9; }
+#cake3d { width: 100%; max-width: 1200px; height: min(600px, 78vw); min-height: 360px; display: block; margin: 0 auto; touch-action: pan-y; cursor: grab; }
+.no3d #cake3d { display: none; }
+.cake-controls { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin-top: .5rem; }
+.pill {
+  font: inherit; padding: .6rem 1.4rem; border-radius: 999px; border: 1.5px solid var(--gold); background: transparent; color: var(--gold-light);
+  cursor: pointer; display: inline-flex; align-items: center; gap: .5rem; transition: background .2s, color .2s;
+}
+.pill:hover, .pill.on { background: var(--gold); color: var(--red-deep); }
+#cake-msg { min-height: 2.6rem; margin-top: 1rem; font-family: "Dancing Script", cursive; font-size: 1.9rem; color: var(--gold); }
